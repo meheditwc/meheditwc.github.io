@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mehedi — 3D Product Modeling, CGI Animation & Interior Design Portfolio</title>
   <meta name="description" content="Official 3D Product Modeling, Photorealistic Packaging Rendering, CGI Product Animation and Interior Design Portfolio of Mehedi." />
+  <link rel="preconnect" href="https://images.weserv.nl" crossorigin />
+  <link rel="preconnect" href="https://ajax.googleapis.com" crossorigin />
   <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
   <style>
     :root {
@@ -531,7 +533,7 @@
           </div>
         </div>
         <div class="hero-video-wrap">
-          <video id="heroVideoPlayer" src="assets/videos/sue_phillips_5_fragrances.mp4" poster="assets/images/sue_phillips_floral_still.png" controls autoplay muted loop playsinline></video>
+          <video id="heroVideoPlayer" src="assets/videos/sue_phillips_5_fragrances.mp4" poster="https://images.weserv.nl/?url=meheditwc.github.io/assets/images/sue_phillips_floral_still.png&w=1400&q=75&output=jpg" controls autoplay muted loop playsinline></video>
         </div>
       </div>
     </section>
@@ -610,7 +612,7 @@
       <div class="glb-box">
         <model-viewer
           id="realGlbViewer"
-          src="assets/models/bardot_perfume.glb"
+          data-src="assets/models/bardot_perfume.glb"
           camera-controls
           auto-rotate
           shadow-intensity="1.2"
@@ -686,6 +688,16 @@
 
     function plural(n, one, many) { return n === 1 ? one : many; }
 
+    // Serve resized, compressed copies of the renders for fast loading.
+    // Originals stay untouched in the repo and are used in the full-screen lightbox.
+    function imgThumb(url, w) {
+      if (!url) return '';
+      return 'https://images.weserv.nl/?url=' + encodeURIComponent('meheditwc.github.io/' + url) + '&w=' + w + '&q=75&output=jpg';
+    }
+    function imgTag(url, w, attrs) {
+      return `<img src="${imgThumb(url, w)}" onerror="this.onerror=null;this.src='${url}';" ${attrs || ''} />`;
+    }
+
     function isInteriorProject(p) { return p.category === 'Interior & ArchViz'; }
 
     function collectVideos() {
@@ -751,7 +763,7 @@
       if (type === 'video') {
         box.innerHTML = `<video src="${url}" controls autoplay muted loop playsinline></video><span class="media-badge">&#127916; 3D Animation</span>`;
       } else {
-        box.innerHTML = `<img src="${url}" alt="3D Render" onclick="openLightbox('image', '${url}')" style="cursor:zoom-in;" /><span class="media-badge">&#128247; 4K Render (Click to Zoom)</span>`;
+        box.innerHTML = `${imgTag(url, 1400, `alt="3D Render" onclick="openLightbox('image', '${url}')" style="cursor:zoom-in;"`)}<span class="media-badge">&#128247; 4K Render (Click to Zoom)</span>`;
       }
       const card = box.closest('.project-card');
       if (card && thumbEl) {
@@ -766,21 +778,21 @@
 
       grid.innerHTML = list.map(p => {
         const hasVideo = p.videos && p.videos.length > 0;
-        const posterAttr = p.coverImage ? ` poster="${p.coverImage}"` : '';
+        const posterAttr = p.coverImage ? ` poster="${imgThumb(p.coverImage, 1000)}"` : '';
         const initialMedia = hasVideo
-          ? `<video src="${p.heroVideo || p.videos[0].url}" controls muted loop playsinline preload="metadata"${posterAttr}></video><span class="media-badge">&#127916; 3D Animation (${p.videos.length} ${plural(p.videos.length, 'Video', 'Videos')})</span>`
-          : `<img src="${p.coverImage}" alt="${p.title}" onclick="openLightbox('image', '${p.coverImage}')" style="cursor:zoom-in;" /><span class="media-badge">&#128247; 4K Studio Render (${p.images.length} ${plural(p.images.length, 'Shot', 'Shots')})</span>`;
+          ? `<video src="${p.heroVideo || p.videos[0].url}" controls muted loop playsinline preload="none"${posterAttr}></video><span class="media-badge">&#127916; 3D Animation (${p.videos.length} ${plural(p.videos.length, 'Video', 'Videos')})</span>`
+          : `${imgTag(p.coverImage, 1000, `alt="${p.title}" onclick="openLightbox('image', '${p.coverImage}')" style="cursor:zoom-in;"`)}<span class="media-badge">&#128247; 4K Studio Render (${p.images.length} ${plural(p.images.length, 'Shot', 'Shots')})</span>`;
 
         const videoThumbs = (p.videos || []).map((v, i) => `
           <div class="thumb-item ${i === 0 ? 'active' : ''}" onclick="switchCardMedia('${p.id}', 'video', '${v.url}', this)" title="${v.label}">
-            <video src="${v.url}#t=0.5" muted preload="metadata"></video>
+            ${p.coverImage ? imgTag(p.coverImage, 200, 'alt="Video" loading="lazy" decoding="async"') : ''}
             <div class="thumb-play">&#9654;</div>
           </div>
         `).join('');
 
         const imgThumbs = (p.images || []).map((img, i) => `
           <div class="thumb-item ${!hasVideo && i === 0 ? 'active' : ''}" onclick="switchCardMedia('${p.id}', 'image', '${img}', this)" title="View 4K Render">
-            <img src="${img}" loading="lazy" alt="Thumb" />
+            ${imgTag(img, 200, 'loading="lazy" decoding="async" alt="Thumb"')}
           </div>
         `).join('');
 
@@ -807,7 +819,7 @@
     }
 
     function videoCardHtml(v) {
-      const posterAttr = v.poster ? ` poster="${v.poster}"` : '';
+      const posterAttr = v.poster ? ` poster="${imgThumb(v.poster, 800)}"` : '';
       return `
         <div class="video-card">
           <video src="${v.url}" controls preload="none" playsinline${posterAttr}></video>
@@ -832,7 +844,7 @@
       const interiorImages = collectImages(true);
       document.getElementById('interiorImagesGrid').innerHTML = interiorImages.map(im => `
         <div class="img-card" onclick="openLightbox('image', '${im.url}')" title="${im.title}">
-          <img src="${im.url}" loading="lazy" alt="${im.title}" />
+          ${imgTag(im.url, 700, `loading="lazy" decoding="async" alt="${im.title}"`)}
           <div class="img-card-info">
             <div class="img-card-title">Interior Design Render</div>
             <div class="img-card-sub">${im.client}</div>
@@ -855,11 +867,25 @@
       if (btn) btn.classList.add('active');
     }
 
+    function lazyLoadGlb() {
+      const viewer = document.getElementById('realGlbViewer');
+      if (!viewer || !viewer.dataset.src) return;
+      const load = () => { if (!viewer.src) viewer.src = viewer.dataset.src; };
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          if (entries.some(e => e.isIntersecting)) { load(); io.disconnect(); }
+        }, { rootMargin: '600px' });
+        io.observe(viewer);
+      } else {
+        load();
+      }
+    }
+
     function renderAllImages() {
       const productImages = collectImages(false);
       document.getElementById('allImagesGrid').innerHTML = productImages.map(im => `
         <div class="img-card" onclick="openLightbox('image', '${im.url}')" title="${im.title}">
-          <img src="${im.url}" loading="lazy" alt="${im.title}" />
+          ${imgTag(im.url, 700, `loading="lazy" decoding="async" alt="${im.title}"`)}
           <div class="img-card-info">
             <div class="img-card-title">4K Product Render</div>
             <div class="img-card-sub">${im.client}</div>
@@ -890,6 +916,7 @@
     renderAllImages();
     renderInterior();
     renderGlbSelector();
+    lazyLoadGlb();
   </script>
 </body>
 </html>
