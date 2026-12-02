@@ -335,7 +335,7 @@
       border: 2px solid transparent;
       cursor: pointer;
       flex-shrink: 0;
-      background: #000;
+      background: linear-gradient(135deg,#141927,#1e2638);
       position: relative;
     }
     .thumb-item.active, .thumb-item:hover { border-color: var(--accent); }
@@ -785,7 +785,7 @@
 
         const videoThumbs = (p.videos || []).map((v, i) => `
           <div class="thumb-item ${i === 0 ? 'active' : ''}" onclick="switchCardMedia('${p.id}', 'video', '${v.url}', this)" title="${v.label}">
-            ${p.coverImage ? imgTag(p.coverImage, 200, 'alt="Video" loading="lazy" decoding="async"') : ''}
+            ${p.coverImage ? imgTag(p.coverImage, 200, 'alt="Video" decoding="async"') : ''}
             <div class="thumb-play">&#9654;</div>
           </div>
         `).join('');
