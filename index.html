@@ -33,6 +33,100 @@
     @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:42px}.hero h1{max-width:780px}.reel{aspect-ratio:1.55}.approach-grid{grid-template-columns:1fr;gap:30px}.about{gap:40px}.contact-grid{align-items:start;flex-direction:column}.contact-actions{flex-direction:row;flex-wrap:wrap}.contact-actions .btn{width:auto}}
     @media(max-width:680px){.wrap{width:min(100% - 36px,var(--wrap))}.nav{height:66px}.navlinks{display:none;position:absolute;left:0;right:0;top:66px;padding:22px 20px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:20px}.navlinks.open{display:flex}.nav-cta{display:none}.menu-toggle{display:block}.hero{padding:54px 0 38px}.hero h1{font-size:clamp(49px,15vw,76px)}.hero-grid{gap:34px}.hero-note{gap:12px 20px;margin-top:34px}.ticker-inner{justify-content:flex-start;overflow:hidden}.section{padding:76px 0}.section-head{display:block;margin-bottom:28px}.section-intro{margin-top:16px}.project-grid{grid-template-columns:1fr;gap:34px}.project-visual{aspect-ratio:1.25}.project-card h3{font-size:28px}.service-grid{grid-template-columns:1fr}.service,.service:not(:first-child){padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}.service:last-child{border-bottom:0}.service h3{margin:15px 0 8px}.about{grid-template-columns:1fr;gap:28px}.about-mark{aspect-ratio:1.4}.about-monogram{font-size:100px}.contact{padding:74px 0}.contact-actions{flex-direction:column;width:100%}.contact-actions .btn{width:100%}.footer-inner{align-items:flex-start;flex-direction:column}.modal{padding:10px}.modal-content{padding:0 16px 22px}.modal-media{grid-template-columns:1fr}.filters{gap:6px}.filter{padding:9px 10px;font-size:8px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+    /* Clear 3D studio redesign: stronger hierarchy, simpler typography, readable cards */
+    :root{--ink:#101827;--paper:#f7f9fc;--paper2:#eef2f8;--muted:#536174;--line:#d8e0eb;--gold:#2864d7;--white:#fff;--dark:#101827;--serif:Arial,Helvetica,sans-serif;--sans:Arial,Helvetica,sans-serif;--wrap:1240px}
+    body{font-family:Arial,Helvetica,sans-serif;color:#101827;background:#f7f9fc}
+    .wrap{width:min(1240px,calc(100% - 56px))}
+    .eyebrow{font-size:12px;letter-spacing:.08em;color:#2864d7;font-weight:700}
+    .topbar{background:rgba(255,255,255,.97);border-bottom:1px solid #d8e0eb}
+    .brand{font-size:14px;letter-spacing:.03em}
+    .brand-mark{border-radius:8px;border-color:#2864d7;color:#2864d7;font-family:Arial,sans-serif;font-weight:800}
+    .navlinks{gap:26px}.navlinks a,.nav-cta{font-size:12px;letter-spacing:.02em;font-weight:700}
+    .nav-cta{border-color:#2864d7;color:#2055b7;border-radius:6px}
+    .hero{background:#101827;padding:76px 0 66px}
+    .hero-grid{grid-template-columns:.95fr 1.05fr;gap:56px}
+    .hero h1{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:clamp(42px,5.2vw,68px);line-height:1.05;letter-spacing:-.045em;margin:20px 0 22px;max-width:620px}
+    .hero h1 em{color:#82adff;font-style:normal;font-weight:800}
+    .hero-copy{font-size:17px;line-height:1.7;color:#d2dbea;max-width:510px}
+    .hero .eyebrow{color:#91b6ff}
+    .hero-actions{gap:12px}.btn{font-size:12px;letter-spacing:.025em;border-radius:6px;padding:15px 18px}
+    .btn-light{background:#2864d7;border-color:#2864d7;color:#fff}.btn-light:hover{background:#174daF;border-color:#174daF;color:#fff}
+    .hero-note{font-size:12px;letter-spacing:.02em;color:#c2ccdc;gap:22px}
+    .reel{aspect-ratio:1.35;border-radius:12px;border:1px solid #39465a;background:#1d2a3c}
+    .reel video{object-fit:cover}
+    .reel-label,.reel-index{font-size:11px;letter-spacing:.04em;background:rgba(16,24,39,.68);padding:9px 12px;border-radius:5px}
+    .ticker{background:#fff;border-color:#d8e0eb;padding:16px 0}
+    .ticker-inner{font-size:11px;letter-spacing:.04em;color:#334155}
+    .ticker b{color:#2864d7}
+    .section{padding:84px 0}
+    .section-head{margin-bottom:34px}
+    .section-head h2,.about-copy h2{font-family:Arial,Helvetica,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:clamp(32px,4vw,48px);line-height:1.12}
+    .section-intro{font-size:15px;line-height:1.7;color:#536174}
+    .filters{gap:9px}.filter{font-size:11px;letter-spacing:0;border-radius:6px;padding:10px 14px;color:#334155;background:#fff}
+    .filter.active,.filter:hover{background:#2864d7;border-color:#2864d7;color:#fff}
+    .project-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}
+    .project-card{background:#fff;border:1px solid #e0e6ef;border-radius:10px;overflow:hidden;box-shadow:0 5px 18px rgba(16,24,39,.045)}
+    .project-visual{aspect-ratio:1.25;border-radius:0;background:#e5ebf4}
+    .project-visual img{object-fit:cover}
+    .visual-overlay{padding:14px;background:linear-gradient(transparent 48%,rgba(10,20,36,.72))}
+    .visual-tag{font-size:10px;letter-spacing:.02em}
+    .view-btn{width:34px;height:34px;background:#2864d7;border:0}
+    .project-meta{margin:16px 16px 8px;font-size:10px;letter-spacing:.02em;color:#2864d7}
+    .project-card h3{font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:20px;line-height:1.3;letter-spacing:-.02em;margin:0 16px 9px}
+    .project-card p{font-size:13px;line-height:1.65;color:#536174;margin:0 16px}
+    .project-foot{margin:14px 16px 16px;padding-top:12px}
+    .project-tools span{font-size:9px;letter-spacing:0;border-radius:4px;background:#edf2fa;color:#40516a}
+    .text-link{font-size:11px;letter-spacing:0;color:#2055b7}
+    .services{background:#edf2f8}
+    .service-grid{gap:16px;border:0}
+    .service,.service:not(:first-child){padding:26px;background:#fff;border:1px solid #dce4ef;border-radius:10px}
+    .service-num{font:700 13px Arial,sans-serif;color:#2864d7}
+    .service h3{font:700 21px/1.25 Arial,sans-serif;margin:20px 0 10px}
+    .service p{font-size:14px;line-height:1.7;color:#536174}
+    .service small{font-size:11px;letter-spacing:0;color:#2864d7;font-weight:700;line-height:1.5}
+    .approach{background:#101827}
+    .approach .section-intro{font-size:15px;line-height:1.7;color:#c2ccdc}
+    .approach-item{padding:25px 0}.approach-item h3{font:700 20px Arial,sans-serif}.approach-item p{font-size:14px;line-height:1.7;color:#c2ccdc}
+    .about{gap:60px}
+    .about-mark{border-radius:12px;background:linear-gradient(135deg,#dce8fb,#b7c9e8)}
+    .about-monogram{font:800 100px Arial,sans-serif;color:#2864d7}
+    .about-copy h2{margin:14px 0 22px}
+    .about-copy p{font-size:15px;line-height:1.8;color:#536174}
+    .about-links a{font-size:12px;letter-spacing:0;color:#2055b7}
+    .contact{background:#dfe9f8;padding:84px 0}
+    .contact h2{font:800 clamp(42px,6vw,68px)/1.04 Arial,sans-serif;letter-spacing:-.045em}
+    .contact h2 em{font-style:normal;color:#2864d7}
+    .contact p{font-size:15px;line-height:1.7;color:#40516a}
+    .contact-actions .btn{font-size:12px;border-radius:6px}
+    .footer{background:#101827}.footer-inner{font-size:11px;letter-spacing:0}
+    .modal{backdrop-filter:blur(6px)}.modal-panel{border-radius:12px;overflow:auto}
+    .modal-content h2{font:800 clamp(26px,4vw,42px)/1.15 Arial,sans-serif;letter-spacing:-.03em}
+    .modal-content p{font-size:14px;line-height:1.7;color:#536174}
+    .modal-caption{font-size:11px;letter-spacing:.02em}
+    @media(max-width:1000px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-grid{gap:34px}}
+    @media(max-width:680px){
+      .wrap{width:calc(100% - 36px)}
+      .hero{padding:52px 0 42px}.hero-grid{grid-template-columns:1fr;gap:30px}
+      .hero h1{font-size:clamp(40px,11vw,56px);line-height:1.08}
+      .hero-copy{font-size:15px;line-height:1.7}
+      .hero-note{font-size:10px;gap:10px 16px}
+      .reel{aspect-ratio:1.15}
+      .section{padding:64px 0}.section-head h2,.about-copy h2{font-size:34px}
+      .section-intro{font-size:14px}
+      .project-grid{grid-template-columns:1fr;gap:22px}
+      .project-card h3{font-size:21px}
+      .service-grid{grid-template-columns:1fr}
+      .service,.service:not(:first-child){padding:22px}
+      .service h3{margin:14px 0 8px}
+      .about{grid-template-columns:1fr;gap:26px}
+      .about-mark{aspect-ratio:1.5}
+      .contact{padding:64px 0}
+      .contact h2{font-size:44px}
+      .contact-actions{flex-direction:column;width:100%}.contact-actions .btn{width:100%}
+      .footer-inner{font-size:10px}
+    }
+
   </style>
 </head>
 <body>
@@ -51,34 +145,34 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow">3D Product Visualisation · CGI Motion · Packaging</div>
-          <h1>Make every product look <em>worth reaching for.</em></h1>
-          <p class="hero-copy">Premium 3D imagery and cinematic CGI films for fragrance, beauty, skincare and consumer brands. Thoughtful lighting, tactile materials and product-first storytelling — made to elevate how your brand is seen.</p>
-          <div class="hero-actions"><a class="btn btn-light" href="#work">Explore selected work <span class="arrow">↗</span></a><a class="btn btn-light" href="#contact">Discuss a project <span class="arrow">↗</span></a></div>
-          <div class="hero-note"><span>Product renders</span><span>CGI animation</span><span>Packaging visuals</span></div>
+          <div class="eyebrow">3D ARTIST & CGI PRODUCT VISUALISATION</div>
+          <h1>3D PRODUCT RENDERING <em>& CGI ANIMATION</em></h1>
+          <p class="hero-copy">I create photorealistic 3D product renders, 3D models, packaging visuals and CGI animations for brands. From a single product image to a complete visual campaign.</p>
+          <div class="hero-actions"><a class="btn btn-light" href="#work">View 3D portfolio <span class="arrow">↗</span></a><a class="btn btn-light" href="#contact">Get a project quote <span class="arrow">↗</span></a></div>
+          <div class="hero-note"><span>3D Modelling</span><span>Product Rendering</span><span>CGI Animation</span></div>
         </div>
         <div class="reel">
-          <span class="reel-index">SHOWREEL / 001</span>
+          <span class="reel-index">3D CGI SHOWREEL</span>
           <video src="assets/videos/sue_phillips_5_fragrances.mp4" poster="assets/images/sue_phillips_floral_still.png" autoplay muted loop playsinline preload="metadata" controls aria-label="3D fragrance product showreel"></video>
-          <span class="reel-label">Selected CGI film — fragrance campaign</span>
+          <span class="reel-label">3D product animation & photorealistic rendering</span>
         </div>
       </div>
     </section>
     <div class="ticker"><div class="wrap ticker-inner"><span>Fragrance <b>✳</b></span><span>Skincare <b>✳</b></span><span>Beauty & cosmetics <b>✳</b></span><span>Consumer products <b>✳</b></span><span>Packaging <b>✳</b></span><span>CGI motion <b>✳</b></span></div></div>
     <section class="section work-section" id="work">
       <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">A selection of recent work</div><h2 class="serif">Made to be remembered.</h2></div><p class="section-intro">A curated collection of product renders, packaging visualisation and CGI motion. Explore projects by category and open each case study to view its imagery and films.</p></div>
+        <div class="section-head"><div><div class="eyebrow">3D PORTFOLIO · SELECTED PROJECTS</div><h2 class="serif">3D renders, models & animations.</h2></div><p class="section-intro">Explore real 3D product visualisation projects. Open any project to view the renders, animation videos, modelling and creative details.</p></div>
         <div class="filters" id="filters" aria-label="Filter projects"></div>
         <div class="project-grid" id="projectGrid"></div>
       </div>
     </section>
     <section class="section services" id="services">
       <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">What I create</div><h2 class="serif">Visuals with a purpose.</h2></div><p class="section-intro">From a single hero image to a complete launch campaign, every visual is designed to make the product feel clear, desirable and distinctive.</p></div>
+        <div class="section-head"><div><div class="eyebrow">MY 3D SERVICES</div><h2 class="serif">What I can create for your brand.</h2></div><p class="section-intro">Choose the 3D service you need—from product modelling and still renders to animation and packaging visualisation.</p></div>
         <div class="service-grid">
-          <article class="service"><span class="service-num">01 /</span><h3>3D Product Rendering</h3><p>Photorealistic product imagery with considered lighting, accurate materials, refined details and polished compositions for e-commerce and brand campaigns.</p><small>Hero images · Product angles · Lifestyle scenes</small></article>
-          <article class="service"><span class="service-num">02 /</span><h3>CGI Product Animation</h3><p>Elegant product films, macro details and cinematic motion that bring packaging, textures and product features to life.</p><small>Product reveals · Motion films · 360° views</small></article>
-          <article class="service"><span class="service-num">03 /</span><h3>Packaging Visualisation</h3><p>Digital packaging mockups and launch-ready visuals that help brands present concepts, finishes and product ranges with confidence.</p><small>Cosmetics · Fragrance · Consumer goods</small></article>
+          <article class="service"><span class="service-num">01 /</span><h3>3D Modelling & Rendering</h3><p>Accurate 3D product modelling and photorealistic renders with realistic materials, studio lighting and polished compositions for e-commerce and advertising.</p><small>Hero images · Product angles · Lifestyle scenes</small></article>
+          <article class="service"><span class="service-num">02 /</span><h3>3D Product Animation</h3><p>High-quality CGI commercials, product reveals, 360-degree spins and cinematic animations that show your product from every angle.</p><small>Product reveals · Motion films · 360° views</small></article>
+          <article class="service"><span class="service-num">03 /</span><h3>Packaging & Label Visualisation</h3><p>Realistic 3D bottle, jar, tube, box and label visuals to present product concepts and finished packaging before or after production.</p><small>Cosmetics · Fragrance · Consumer goods</small></article>
         </div>
       </div>
     </section>
@@ -95,12 +189,12 @@
     <section class="section" id="about">
       <div class="wrap about">
         <div class="about-mark" aria-hidden="true"><span class="about-monogram">M.</span></div>
-        <div class="about-copy"><div class="eyebrow">Behind the visuals</div><h2>Product detail meets visual storytelling.</h2><p>I’m Mehedi, a 3D product visualisation artist focused on creating polished imagery and CGI motion for products and brands. My work spans fragrance, skincare, cosmetics, packaging, consumer products and hard-surface visualisation.</p><p>Working with tools including Blender, 3ds Max and V-Ray, I bring together technical modelling and art direction to create visuals that help products stand out across digital storefronts and brand campaigns.</p><div class="about-links"><a href="https://www.behance.net/meheditwcm" target="_blank" rel="noopener">Behance ↗</a><a href="https://www.linkedin.com/in/meheditwcm/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+        <div class="about-copy"><div class="eyebrow">ABOUT THE 3D ARTIST</div><h2>Meet Mehedi — 3D Product Visualisation Artist.</h2><p>I’m Mehedi, a 3D product visualisation artist focused on creating polished imagery and CGI motion for products and brands. My work spans fragrance, skincare, cosmetics, packaging, consumer products and hard-surface visualisation.</p><p>Working with tools including Blender, 3ds Max and V-Ray, I bring together technical modelling and art direction to create visuals that help products stand out across digital storefronts and brand campaigns.</p><div class="about-links"><a href="https://www.behance.net/meheditwcm" target="_blank" rel="noopener">Behance ↗</a><a href="https://www.linkedin.com/in/meheditwcm/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
       </div>
     </section>
     <section class="contact" id="contact">
       <div class="wrap contact-grid">
-        <div><div class="eyebrow">Have a product in mind?</div><h2>Let’s make it<br><em class="serif">stand out.</em></h2><p>Tell me about your product, your brand and what you’re looking to create. I’d be happy to discuss a visual direction for your next launch.</p></div>
+        <div><div class="eyebrow">START A 3D PROJECT</div><h2>Need 3D renders<br><em class="serif">or animation?</em></h2><p>Tell me about your product, your brand and what you’re looking to create. I’d be happy to discuss a visual direction for your next launch.</p></div>
         <div class="contact-actions"><a class="btn" href="mailto:meheditwcm@gmail.com?subject=3D%20Product%20Visualisation%20Enquiry">Email Me <span class="arrow">↗</span></a><a class="btn" href="https://www.linkedin.com/in/meheditwcm/" target="_blank" rel="noopener">Connect on LinkedIn <span class="arrow">↗</span></a></div>
       </div>
     </section>
