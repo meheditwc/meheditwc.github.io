@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>3D MEHEDI — 3D Product Animation & CGI Renders for E-commerce Brands</title>
-  <meta name="description" content="3D MEHEDI — scroll-stopping 3D product animation and photorealistic CGI renders for fragrance, skincare, beverage and e-commerce brands. Free 48-hour draft of your own product." />
+  <meta name="description" content="3D product animation and CGI renders for fragrance, skincare and e-commerce brands. Watch the work first." />
   <meta property="og:title" content="3D MEHEDI — Your product, in motion." />
   <meta property="og:description" content="Studio 3D animation for e-commerce brands. Fragrance, skincare, beverage & packaging CGI — judge it on a free 48h draft of your own product." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://meheditwc.github.io/" />
-  <meta property="og:image" content="https://images.weserv.nl/?url=meheditwc.github.io/assets/images/sue_phillips_floral_still.png&w=1200&q=80&output=jpg" />
+  <meta property="og:image" content="https://images.weserv.nl/?url=meheditwc.github.io/assets/images/clarity_oil_cover.png&w=1200&q=80&output=jpg" />
   <meta name="theme-color" content="#0a0908" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0908'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' fill='%23d4af6a' text-anchor='middle'%3E3D%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -522,6 +522,48 @@
       .mobile-cta a{flex:1;justify-content:center;padding:14px 10px;font-size:14px;box-shadow:0 12px 32px rgba(0,0,0,.55)}
       body{padding-bottom:76px}
     }
+
+    /* ===== 31 Dec simplify (Jalina feedback): video is the focal point ===== */
+    body{background:var(--bg)}
+    .nav{padding:10px 28px}
+    .hero{grid-template-columns:.72fr 1.55fr;gap:28px;padding:36px 0 30px}
+    .hero h1{font-size:clamp(30px,3.4vw,44px)}
+    .hero p{font-size:15.5px;margin-bottom:18px}
+    .hero-stats{display:none}
+    .pill{margin-bottom:12px}
+    .hero-video-wrap{aspect-ratio:16/9}
+    .section{padding:40px 0}
+    .section-head{margin-bottom:18px}
+    .section-head p{display:none}
+    .section-kicker{display:none}
+    .projects-grid{grid-template-columns:repeat(auto-fill,minmax(460px,1fr))}
+    .video-grid{grid-template-columns:repeat(auto-fill,minmax(420px,1fr))}
+    @media (max-width:560px){.projects-grid,.video-grid{grid-template-columns:1fr}}
+    .media-box{aspect-ratio:16/10}
+    .media-box video{object-fit:contain}
+    .card-body{padding:14px 18px 16px}
+    .card-desc{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:10px}
+    .card-usecase,.tags{display:none}
+    .img-card img{height:260px}
+    /* In-context / A+ placement mock */
+    .context-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:stretch}
+    @media (max-width:900px){.context-grid{grid-template-columns:1fr}}
+    .pdp-mock{background:#fff;color:#111;border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;min-height:340px}
+    @media (max-width:560px){.pdp-mock{grid-template-columns:1fr}}
+    .pdp-mock video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+    .pdp-copy{padding:22px}
+    .pdp-copy .pdp-brand{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8a6d3b;font-weight:800}
+    .pdp-copy h3{font-family:Georgia,serif;font-size:24px;margin:6px 0 8px;color:#111}
+    .pdp-stars{color:#d4af6a;letter-spacing:2px;font-size:14px}
+    .pdp-price{font-size:20px;font-weight:800;margin:10px 0}
+    .pdp-copy li{margin:6px 0 6px 18px;font-size:14px;color:#333}
+    .pdp-buy{display:inline-block;margin-top:14px;background:#111;color:#fff;padding:11px 22px;border-radius:999px;font-weight:700;font-size:14px}
+    .aplus-mock{background:var(--bg-card);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+    .aplus-mock img{width:100%;height:230px;object-fit:cover;display:block}
+    .aplus-copy{padding:18px 20px}
+    .aplus-copy h3{font-size:19px;margin-bottom:6px}
+    .aplus-copy p{color:var(--muted);font-size:14px}
+    .context-note{color:var(--muted);font-size:13px;margin-top:12px}
   </style>
 </head>
 <body>
@@ -534,16 +576,16 @@
         <span>MEHEDI &middot; 3D PRODUCT STUDIO</span>
       </a>
       <nav class="nav-links">
-        <a href="#animations">3D Product Animation (<span data-count="animations">24</span>)</a>
-        <a href="#projects">Client Projects (<span data-count="projects">15</span>)</a>
-        <a href="#renders">3D Product Rendering (<span data-count="renders">73</span>)</a>
-        <a href="#interior">Interior Design (<span data-count="interior">9</span>)</a>
+        <a href="#animations">Animation</a>
+        <a href="#projects">Projects</a>
+        <a href="#renders">Renders</a>
+        <a href="#interior">Interior</a>
+        <a href="#in-context">In Context</a>
         <a href="#real-3d-models" style="display:none">3D Models (.GLB)</a>
         <a href="#contact">Contact</a>
       </nav>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a class="btn btn-emerald" href="https://www.behance.net/meheditwcm" target="_blank" rel="noopener">Behance Portfolio</a>
-        <a class="btn btn-primary" href="mailto:meheditwcm@gmail.com?subject=3D%20Product%20Modeling%20%26%20Animation%20Project%20Inquiry">Hire Me / Request Free 3D Test</a>
+        <a class="btn btn-primary" href="mailto:meheditwcm@gmail.com?subject=3D%20Product%20Modeling%20%26%20Animation%20Project%20Inquiry">Free 48h draft</a>
       </div>
     </div>
   </header>
@@ -552,10 +594,10 @@
     <!-- Hero Section -->
     <section class="hero">
       <div>
-        <div class="pill">&#9679; Available for Freelance 3D Product Projects &amp; Retainers</div>
-        <h1>Your product, <span>in motion.</span> Studio 3D animation for e-commerce brands.</h1>
+        <div class="pill">&#9679; Available for product projects</div>
+        <h1>Your product, <span>in motion.</span></h1>
         <p>
-          Hi, I'm <strong>Mehedi</strong>. I help funded hardware startups, fragrance &amp; skincare brands, beverage makers, and design studios turn physical products into scroll-stopping 3D animations and studio renders that make people stop, look — and buy. Scent you can almost smell through the screen.
+          3D product animation for fragrance, skincare and e-commerce brands. The work is below — press play.
         </p>
         <div class="hero-ctas">
           <a class="btn btn-primary" href="#animations">&#127916; See client work</a>
@@ -580,10 +622,10 @@
       <!-- Real Client Video Showreel Player -->
       <div class="hero-stage">
         <div class="stage-top">
-          <span class="stage-title" id="heroVideoLabel">&#127916; Sue Phillips NYC — 5 Fragrances 3D CGI Commercial</span>
+          <span class="stage-title" id="heroVideoLabel">&#127916; Clarity Oil — 3D Dropper Bottle CGI Commercial</span>
           <div class="reel-tabs">
-            <button class="reel-tab active" onclick="setHeroReel('assets/videos/sue_phillips_5_fragrances.mp4', 'Sue Phillips NYC — 5 Fragrances 3D CGI Commercial', this)">Sue Phillips (5 Scents)</button>
-            <button class="reel-tab" onclick="setHeroReel('assets/videos/clarity_oil_animation.mp4', 'Clarity Oil — 3D Dropper Bottle CGI Commercial', this)">Clarity Oil 3D</button>
+            <button class="reel-tab active" onclick="setHeroReel('assets/videos/clarity_oil_animation.mp4', 'Clarity Oil — 3D Dropper Bottle CGI Commercial', this)">Clarity Oil 3D</button>
+            <button class="reel-tab" onclick="setHeroReel('assets/videos/sue_phillips_5_fragrances.mp4', 'Sue Phillips NYC — 5 Fragrances 3D CGI Commercial', this)">Sue Phillips (5 Scents)</button>
             <button class="reel-tab" onclick="setHeroReel('assets/videos/bardot_perfume_reveal.mp4', 'Bardot Luxury Perfume — 3D Bottle Reveal', this)">Bardot Perfume</button>
             <button class="reel-tab" onclick="setHeroReel('assets/videos/christianosam_watch_video.mp4', 'Christianosam — Luxury 3D Watch Commercial', this)">Luxury Watch</button>
             <button class="reel-tab" onclick="setHeroReel('assets/videos/chocolate_drink_anim.mp4', 'Chocolate Drink — 3D Beverage Animation', this)">Beverage CGI</button>
@@ -591,31 +633,8 @@
           </div>
         </div>
         <div class="hero-video-wrap">
-          <video id="heroVideoPlayer" src="assets/videos/sue_phillips_5_fragrances.mp4" poster="https://images.weserv.nl/?url=meheditwc.github.io/assets/images/sue_phillips_floral_still.png&w=1400&q=75&output=jpg" controls autoplay muted loop playsinline preload="metadata"></video>
+          <video id="heroVideoPlayer" src="assets/videos/clarity_oil_animation.mp4"  controls autoplay muted loop playsinline preload="metadata"></video>
         </div>
-      </div>
-    </section>
-
-    <!-- Trust strip -->
-    <div class="trust-strip" style="border:1px solid var(--border);background:var(--bg-card);border-radius:14px;padding:16px 22px;margin:8px 0 4px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
-      <div style="font-weight:700;font-size:15px;">&#10003; 5 scent animations for a fragrance brand — delivered, paid, reordered.</div>
-      <a class="btn btn-emerald" href="#contact">Get a free 48h draft</a>
-    </div>
-
-
-    <!-- Fragrance spotlight -->
-    <section class="fragrance-band reveal" aria-label="Fragrance 3D animation">
-      <div class="section-kicker">Fragrance &middot; Signature Work</div>
-      <h2>Selling scent on a screen is the hardest brief in marketing. That's the gap I build for.</h2>
-      <p>Nobody can smell a post — so the animation has to do it: the mist, the diffusion, the bottle as hero, glass caustics and label typography rendered true to your artwork. Five scent animations for Sue Phillips House of Fragrance (NYC), plus Bardot and other fragrance client work below.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a class="btn btn-primary" href="#projects" onclick="filterProjects('Fragrance &amp; Perfume', document.querySelectorAll('#categoryFilters .filter-btn')[1])">See fragrance work</a>
-        <a class="btn btn-emerald" href="#contact">Free 48h draft of your bottle</a>
-      </div>
-      <div class="process">
-        <div class="process-step"><b>1 &middot; Send a photo</b><span>One product photo or your label artwork — that's all I need to start.</span></div>
-        <div class="process-step"><b>2 &middot; Free 48h draft</b><span>A watermarked preview of your own product in motion, judged on your bottle, not my portfolio.</span></div>
-        <div class="process-step"><b>3 &middot; Commercial set</b><span>Clean files, renders and source files for ads, PDP and launch — label-accurate, ready to sell.</span></div>
       </div>
     </section>
 
@@ -624,7 +643,7 @@
       <div class="section-head">
         <div>
           <div class="section-kicker">Menu &middot; Motion</div>
-          <h2>3D Product Animation (<span data-count="animations">24</span> Videos)</h2>
+          <h2>Animation</h2>
           <p>From luxury fragrance commercials (Sue Phillips NYC, Bardot, Pink Fragrance) to macro watch animations, beverage pours, and automotive CGI.</p>
         </div>
       </div>
@@ -634,8 +653,8 @@
     <!-- Mid-page CTA -->
     <div class="cta-band" style="background:linear-gradient(135deg,#131829 0%,#1e1b4b 100%);border:1px solid #312e81;border-radius:16px;padding:26px 30px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:10px;">
       <div>
-        <div style="font-size:20px;font-weight:800;margin-bottom:4px;">Want your product in motion like this?</div>
-        <div style="color:#cbd5e1;font-size:14.5px;">Send a product photo — get a free 48-hour 3D draft to judge the quality first.</div>
+        <div style="font-size:20px;font-weight:800;margin-bottom:4px;">Your product, in motion like this?</div>
+        <div style="color:#cbd5e1;font-size:14.5px;">Send a product photo. Free 48-hour draft first.</div>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
         <a class="btn btn-primary" href="mailto:meheditwcm@gmail.com?subject=Free%2048-Hour%203D%20Draft%20Request">&#9993; Get a free 48h draft</a>
@@ -649,7 +668,7 @@
       <div class="section-head">
         <div>
           <div class="section-kicker">Client Case Studies</div>
-          <h2>Real Client 3D Projects &amp; Deliveries</h2>
+          <h2>Client Projects</h2>
           <p>Click any thumbnail inside a project card to switch between its 3D animation videos and multi-angle 4K studio renders.</p>
         </div>
       </div>
@@ -673,7 +692,7 @@
       <div class="section-head">
         <div>
           <div class="section-kicker">Menu &middot; Stills</div>
-          <h2>3D Product Rendering — 4K Studio Renders (<span data-count="renders">73</span>)</h2>
+          <h2>Renders</h2>
           <p>Click any render to inspect full-screen lighting, glass caustics, label typography, and surface textures.</p>
         </div>
       </div>
@@ -685,7 +704,7 @@
       <div class="section-head">
         <div>
           <div class="section-kicker">Menu &middot; Spaces</div>
-          <h2>Interior Design &amp; ArchViz (<span data-count="interior">9</span> Renders + Walkthrough)</h2>
+          <h2>Interior</h2>
           <p>Photorealistic residential interiors, furniture visualization, and architectural walkthrough animation — living rooms, home office, and the Modern Glass Pavilion.</p>
         </div>
       </div>
@@ -716,14 +735,45 @@
       </div>
     </section>
 
+
+    <!-- In context: how the work sits on a product page / A+ module -->
+    <section class="section" id="in-context">
+      <div class="section-head"><div><h2>In Context</h2></div></div>
+      <div class="context-grid">
+        <div class="pdp-mock" aria-label="Example product page placement">
+          <video src="assets/videos/clarity_oil_animation.mp4" controls muted loop playsinline preload="none"></video>
+          <div class="pdp-copy">
+            <div class="pdp-brand">Your Brand</div>
+            <h3>Your Product Name</h3>
+            <div class="pdp-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <div class="pdp-price">$—</div>
+            <ul>
+              <li>Hero video where the buy decision happens</li>
+              <li>Texture, label and glass detail up close</li>
+              <li>Same film cut for ads and social</li>
+            </ul>
+            <span class="pdp-buy">Add to Cart</span>
+          </div>
+        </div>
+        <div class="aplus-mock" aria-label="Example A+ content module">
+          <img src="assets/images/clarity_oil_cover.png" alt="Product render inside an A+ content module" loading="lazy" />
+          <div class="aplus-copy">
+            <h3>Amazon A+ / PDP module</h3>
+            <p>Full-width render and video modules that show the product in situ — on the page, in the routine, next to the ingredients — so a shopper understands the value without holding it.</p>
+          </div>
+        </div>
+      </div>
+      <p class="context-note">Placement example using previous client work. Your page, your product, same treatment.</p>
+    </section>
+
     <!-- 6. Direct Contact & Free 48-Hour 3D Test CTA -->
     <section class="section" id="contact">
       <div class="cta-band" style="background:linear-gradient(135deg,#131829 0%,#1e1b4b 100%);border:1px solid #312e81;border-radius:20px;padding:40px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;">
         <div style="max-width:680px;">
           <div class="pill">&#127919; Zero-Risk Trial for Funded Brands &amp; Design Studios</div>
-          <h2 style="font-size:30px;font-weight:800;margin-bottom:10px;">Want a Free 48-Hour 3D Render Test of Your Product?</h2>
+          <h2 style="font-size:30px;font-weight:800;margin-bottom:10px;">Free 48-hour draft of your product</h2>
           <p style="color:#cbd5e1;font-size:15.5px;">
-            Send me a photo, CAD file, or dieline of your product. I'll build a complimentary 4K studio render or 3-shot animation concept so you can evaluate the quality before committing.
+            Send a photo or label artwork. Judge the draft on your own product before committing.
           </p>
         </div>
         <div style="display:flex;flex-direction:column;gap:12px;min-width:260px;">
@@ -806,13 +856,59 @@
       return `<img src="${imgThumb(url, w)}" onerror="this.onerror=null;this.src='${url}';" ${attrs || ''} />`;
     }
 
+    // Each video's thumbnail is a frame extracted from that exact video
+    // (assets/posters/<video-name>.jpg), so poster always matches the video.
+    const POSTER_CACHE = {};
+    function videoPoster(url) { return POSTER_CACHE[url] || ''; }
+
+    // Thumbnail = a frame captured from that exact video, so it always
+    // matches what plays. Captured once per video, applied everywhere.
+    function capturePoster(url) {
+      return new Promise(resolve => {
+        if (POSTER_CACHE[url]) return resolve(POSTER_CACHE[url]);
+        const v = document.createElement('video');
+        v.muted = true; v.playsInline = true; v.preload = 'metadata'; v.src = url;
+        const done = val => { v.removeAttribute('src'); v.load(); resolve(val); };
+        v.addEventListener('loadedmetadata', () => {
+          v.currentTime = Math.min(Math.max(v.duration * 0.3, 0.4), Math.max(v.duration - 0.1, 0.4));
+        });
+        v.addEventListener('seeked', () => {
+          try {
+            const c = document.createElement('canvas');
+            const w = Math.min(480, v.videoWidth || 480);
+            c.width = w; c.height = Math.round(w * (v.videoHeight || 270) / (v.videoWidth || 480));
+            c.getContext('2d').drawImage(v, 0, 0, c.width, c.height);
+            POSTER_CACHE[url] = c.toDataURL('image/jpeg', 0.72);
+          } catch (e) { /* keep placeholder */ }
+          applyPoster(url);
+          done(POSTER_CACHE[url] || '');
+        });
+        v.addEventListener('error', () => done(''));
+        setTimeout(() => done(POSTER_CACHE[url] || ''), 20000);
+      });
+    }
+    function applyPoster(url) {
+      const p = POSTER_CACHE[url];
+      if (!p) return;
+      document.querySelectorAll('video[data-poster-for="' + url + '"]').forEach(el => { el.poster = p; });
+      document.querySelectorAll('img[data-poster-for="' + url + '"]').forEach(el => { el.src = p; });
+      const hero = document.getElementById('heroVideoPlayer');
+      if (hero && hero.getAttribute('src') === url) hero.poster = p;
+    }
+    async function captureAllPosters() {
+      const urls = [...new Set(collectVideos().map(v => v.url))];
+      let i = 0;
+      async function worker() { while (i < urls.length) { await capturePoster(urls[i++]); } }
+      await Promise.all([worker(), worker(), worker()]);
+    }
+
     function isInteriorProject(p) { return p.category === 'Interior & ArchViz'; }
 
     function collectVideos() {
       const all = [];
       PROJECTS.forEach(p => {
         (p.videos || []).forEach(v => {
-          all.push({ ...v, client: p.client, category: p.category, poster: p.coverImage || '' });
+          all.push({ ...v, client: p.client, category: p.category, poster: videoPoster(v.url) });
         });
       });
       return all;
@@ -851,6 +947,7 @@
 
     function setHeroReel(videoUrl, label, btn) {
       const player = document.getElementById('heroVideoPlayer');
+      player.poster = videoPoster(videoUrl);
       player.src = videoUrl;
       player.play();
       document.getElementById('heroVideoLabel').textContent = '🎬 ' + label;
@@ -869,7 +966,7 @@
       const box = document.getElementById('media-box-' + projId);
       if (!box) return;
       if (type === 'video') {
-        box.innerHTML = `<video src="${url}" controls autoplay muted loop playsinline></video><span class="media-badge">&#127916; 3D Animation</span>`;
+        box.innerHTML = `<video src="${url}" data-poster-for="${url}" poster="${videoPoster(url)}" controls autoplay muted loop playsinline></video><span class="media-badge">&#127916; 3D Animation</span>`;
       } else {
         box.innerHTML = `${imgTag(url, 1400, `alt="3D Render" onclick="openLightbox('image', '${url}')" style="cursor:zoom-in;"`)}<span class="media-badge">&#128247; 4K Render (Click to Zoom)</span>`;
       }
@@ -886,14 +983,14 @@
 
       grid.innerHTML = list.map(p => {
         const hasVideo = p.videos && p.videos.length > 0;
-        const posterAttr = p.coverImage ? ` poster="${imgThumb(p.coverImage, 1000)}"` : '';
+        const posterAttr = hasVideo ? ` poster="${videoPoster(p.heroVideo || p.videos[0].url)}"` : '';
         const initialMedia = hasVideo
-          ? `<video src="${p.heroVideo || p.videos[0].url}" controls muted loop playsinline preload="none"${posterAttr}></video><span class="media-badge">&#127916; 3D Animation (${p.videos.length} ${plural(p.videos.length, 'Video', 'Videos')})</span>`
+          ? `<video src="${p.heroVideo || p.videos[0].url}" data-poster-for="${p.heroVideo || p.videos[0].url}" controls muted loop playsinline preload="none"${posterAttr}></video><span class="media-badge">&#127916; 3D Animation (${p.videos.length} ${plural(p.videos.length, 'Video', 'Videos')})</span>`
           : `${imgTag(p.coverImage, 1000, `alt="${p.title}" onclick="openLightbox('image', '${p.coverImage}')" style="cursor:zoom-in;"`)}<span class="media-badge">&#128247; 4K Studio Render (${p.images.length} ${plural(p.images.length, 'Shot', 'Shots')})</span>`;
 
         const videoThumbs = (p.videos || []).map((v, i) => `
           <div class="thumb-item ${i === 0 ? 'active' : ''}" onclick="switchCardMedia('${p.id}', 'video', '${v.url}', this)" title="${v.label}">
-            ${p.coverImage ? imgTag(p.coverImage, 200, 'alt="Video" decoding="async"') : ''}
+            <img data-poster-for="${v.url}" src="${videoPoster(v.url) || 'data:image/gif;base64,R0lGODlhAQABAAAAACw='}" alt="Video" decoding="async" />
             <div class="thumb-play">&#9654;</div>
           </div>
         `).join('');
@@ -928,10 +1025,10 @@
     }
 
     function videoCardHtml(v) {
-      const posterAttr = v.poster ? ` poster="${imgThumb(v.poster, 800)}"` : '';
+      const posterAttr = v.poster ? ` poster="${v.poster}"` : '';
       return `
         <div class="video-card">
-          <video src="${v.url}" controls preload="none" playsinline${posterAttr}></video>
+          <video src="${v.url}" data-poster-for="${v.url}" controls muted preload="none" playsinline${posterAttr}></video>
           <div class="video-card-info">
             <div>
               <div class="video-card-title">${v.label}</div>
@@ -1031,6 +1128,7 @@
     renderInterior();
     renderGlbSelector();
     lazyLoadGlb();
+    captureAllPosters();
   </script>
 </body>
 </html>
